@@ -1,0 +1,187 @@
+:root {
+    --primary: rgb(0, 128, 0);
+    --primary-dark: rgb(0, 100, 0);
+    --light: #ffffff;
+    --dark: #333333;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light);
+    background-image: url('../images/contact_postuler.jpg'); /* Chemin vers l'image de fond */
+    background-size: cover;
+    background-position: center;
+    color: var(--dark);
+    line-height: 1.6;
+    margin-top: 8px; /* Pour éviter que le contenu soit masqué sous la barre fixe */
+}
+
+/* Barre verte top */
+body:before {
+    content: "";
+    display: block;
+    height: 8px;
+    background-color: var(--primary);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* Navbar */
+.navbar {
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--light);
+    box-shadow: var(--box-shadow);
+    position: relative;
+    z-index: 999;
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--dark);
+    text-decoration: none;
+    padding: 0.5rem 0.8rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* Formulaire section */
+.formulaire {
+    max-width: 600px;
+    background-color: #f9f9f9;
+    margin: 3rem auto;
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.titre {
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--primary);
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+form label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    transition: border 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form input[type="submit"] {
+    background-color: var(--primary);
+    color: var(--light);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    align-self: flex-start;
+}
+
+form input[type="submit"]:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--box-shadow);
+}
+
+/* Messages de retour */
+.message-container {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.message {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    font-weight: 500;
+}
+
+.success {
+    background-color: rgba(0, 128, 0, 0.1);
+    color: var(--primary);
+    border: 1px solid var(--primary);
+}
+
+.error {
+    background-color: rgba(220, 20, 20, 0.1);
+    color: #cc0000;
+    border: 1px solid #cc0000;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .formulaire {
+        margin: 2rem 1rem;
+        padding: 1.5rem;
+    }
+
+    form input[type="submit"] {
+        width: 100%;
+        text-align: center;
+    }
+}

@@ -1,0 +1,140 @@
+/* deconnexion.css */
+
+/* Reset et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* En-tête et navigation */
+header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+.nav-links {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #4caf50;  /* Changé de bleu #3057D5 à vert */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.logo:hover {
+    color: #3b8a3e;  /* Changé de bleu #1A3CB2 à vert foncé */
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #4caf50;  /* Changé de bleu #3057D5 à vert */
+}
+
+/* Message de déconnexion */
+.message {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #4caf50;  /* Changé de bleu #3057D5 à vert */
+    margin: 2rem 0 3rem;
+    text-align: center;
+}
+
+/* Conteneur des boutons */
+.button-container {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Style des boutons */
+.btn {
+    display: inline-block;
+    background-color: #4caf50;  /* Changé de bleu #3057D5 à vert */
+    color: white;
+    padding: 0.8rem 1.6rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(76, 175, 80, 0.2);  /* Modifié la couleur rgba */
+}
+
+.btn:hover {
+    background-color: #3b8a3e;  /* Changé de bleu #1A3CB2 à vert foncé */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(76, 175, 80, 0.3);  /* Modifié la couleur rgba */
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .nav-links {
+        padding: 1rem;
+    }
+    
+    .message {
+        font-size: 1.5rem;
+        margin: 1.5rem 0 2rem;
+        padding: 0 1rem;
+    }
+    
+    .button-container {
+        flex-direction: column;
+        width: 90%;
+        max-width: 300px;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 0.5rem;
+    }
+}

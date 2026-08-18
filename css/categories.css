@@ -1,0 +1,281 @@
+/* CSS/categories.css - Version avec palette bleue/ardoise */
+
+/* ===== Variables & Reset ===== */
+:root {
+    --primary-color: #4a6fa5;  /* Bleu ardoise principal */
+    --primary-light: #6b8cbc;
+    --primary-dark: #3a5a80;
+    --secondary-color: #f8f9fa;
+    --accent-color: #6c757d;    /* Gris bleuté */
+    --text-color: #343a40;
+    --text-light: #6c757d;
+    --border-color: #e9ecef;
+    --success-color: #28a745;
+    --error-color: #dc3545;
+    --error-dark: #bd2130;  /* Version plus foncée pour le hover */
+    --warning-color: #ffc107;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    --transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: #f8fafc;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ===== Structure ===== */
+.header {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary-color));
+    color: white;
+    padding: 1.25rem 2rem;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* ===== Typographie ===== */
+h1 {
+    font-size: 2.25rem;
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin-bottom: 1.75rem;
+    position: relative;
+    text-align: center;
+}
+
+h1::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: var(--primary-color);
+    margin: 0.75rem auto 0;
+    opacity: 0.5;
+}
+
+/* ===== Éléments interactifs ===== */
+.logo {
+    color: white;
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+}
+
+.logo:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.back-link {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 0.5rem 1.25rem;
+    border-radius: 50px;
+    transition: var(--transition);
+}
+
+.back-link:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== Tableaux ===== */
+.category-section {
+    background: white;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    margin-bottom: 2.5rem;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-section:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.category-title {
+    background: var(--primary-color);
+    color: white;
+    padding: 1rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+th {
+    background-color: var(--secondary-color);
+    color: var(--primary-dark);
+    font-weight: 600;
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 2px solid var(--border-color);
+}
+
+td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background-color: rgba(74, 111, 165, 0.03);
+}
+
+/* ===== Formulaires ===== */
+.category-select {
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: inherit;
+    background-color: white;
+    transition: var(--transition);
+}
+
+.category-select:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(74, 111, 165, 0.15);
+    outline: none;
+}
+
+.comment-box {
+    width: 100%;
+    min-height: 100px;
+    padding: 0.8rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    resize: vertical;
+    font-family: inherit;
+    transition: var(--transition);
+    line-height: 1.5;
+}
+
+.comment-box:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(74, 111, 165, 0.15);
+}
+
+/* ===== Boutons ===== */
+.save-btn, .delete-btn {
+    color: white;
+    border: none;
+    padding: 0.75rem 1.75rem;
+    border-radius: 50px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+}
+
+.save-btn {
+    background-color: var(--primary-color);
+}
+
+.save-btn:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(74, 111, 165, 0.2);
+}
+
+.delete-btn {
+    background-color: var(--error-color);
+    margin-left: 10px;
+}
+
+.delete-btn:hover {
+    background-color: var(--error-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.2);
+}
+
+.form-footer {
+    padding: 1.5rem;
+    background-color: var(--secondary-color);
+    border-top: 1px solid var(--border-color);
+    text-align: right;
+}
+
+/* ===== Messages ===== */
+.success-message {
+    background-color: rgba(40, 167, 69, 0.1);
+    color: var(--success-color);
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 4px solid var(--success-color);
+    margin: 1.5rem 0;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+    .container {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+        padding: 1rem;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    th, td {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .comment-box {
+        min-height: 80px;
+    }
+}
+
+/* Ajouts pour la fonctionnalité de suppression */
+.delete-cell {
+    text-align: center;
+    vertical-align: middle;
+}

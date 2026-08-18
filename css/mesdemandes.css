@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+:root {
+    --primary: #1E7E26;
+    --primary-dark: #145A19;
+    --light: #ffffff;
+    --dark: #333333;
+    --gray: #f4f4f4;
+    --border-radius: 4px;
+    --box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('../images/mesdemandes.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+/* Header */
+header {
+    background-color: var(--light);
+    color: var(--primary);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--box-shadow);
+    position: relative;
+}
+
+/* Barre verte au-dessus du header */
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color: var(--primary);
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primary);
+}
+
+/* Secondary nav */
+main nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+}
+
+main nav ul li h1 {
+    font-size: 22px;
+    color: var(--primary);
+    margin: 10px 0;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+main nav ul li h1:hover {
+    color: var(--primary-dark);
+}
+
+/* Table */
+table {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: var(--gray);
+    box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary);
+    color: var(--light);
+}
+
+tr:nth-child(even) {
+    background-color: var(--light);
+}
+
+/* Submit button */
+input[type="submit"] {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: var(--primary);
+    color: var(--light);
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* Messages */
+p {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+a {
+    color: var(--primary-dark);
+    text-decoration: none;
+}
