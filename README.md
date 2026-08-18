@@ -1,63 +1,133 @@
-# prj_web_2425_t7
-Renaux Maxime "Maximus-0101"
-Ziani Adam "DaKaKouKou"
-Uçar Ali "AliUcar05"
-Pasic Ena "Miniiie6"
+# 🌱 CLS Consulting
 
-Nom du site : Cls-Consulting
+CLS Consulting is a **PHP and MySQL/MariaDB web application** developed for a company specializing in **electrical installations, renewable energy, and energy consulting**.
 
-sujet : consulting, installation électrique orienté énergie renouvelable
+The platform allows users to discover the company's services and projects, read news, contact the company, and submit job applications. It also includes an **administration interface** for managing the website.
 
-Uçar Ali:
+## 🚀 Features
 
-    page categories
-    
-    formulaire contact + Maxime
+### 👤 User Features
 
-    Création de la base de donnée du site
+* User registration and login
+* Personal account management
+* View company services
+* View completed projects
+* Read news articles
+* Contact the company
+* Submit job applications
+* Manage submitted requests
 
-    page mon compte , projet, mes demandes, actualités, accueil, …
+### 🔐 Administration Features
 
-    Ckeditor -> système  écriture d'article + ajout d'images des projets
+* Administrator authentication
+* Admin dashboard
+* Manage projects
+* Create and edit news articles
+* Manage contact requests
+* Manage job applications
+* Organize requests by priority
+* Content editing with CKEditor
 
-Renaux Maxime:
+## 🛠️ Technologies
 
-    page categories 
+* PHP
+* MySQL / MariaDB
+* PDO
+* HTML5
+* CSS3
+* JavaScript
+* CKEditor
+* Apache
 
-    formulaire contact + Ali
+## 📁 Project Structure
 
-    système de changement de mail (onglet mon compte) -> avec page changement_mail
+```text
+projet/
+├── accueil.php
+├── accueiladminv2.php
+├── actualites.php
+├── actualitesadmin.php
+├── apropos.php
+├── contacter.php
+├── inscription.php
+├── login.php
+├── moncompte.php
+├── postuler.php
+├── projets.php
+├── projetsadmin.php
+├── services_M.php
+├── css/
+├── images/
+├── ckeditor5/
+├── db_connection.php
+├── conf.inc.php
+└── Last_db.sql
+```
 
-    page services
+## ⚙️ Installation
 
-    page accueil -> "Cliquez ici"
+### 1. Clone the repository
 
-    mise en forme page déconnexion
+```bash
+git clone YOUR_REPOSITORY_URL
+cd projet
+```
 
-    inscription : ajout du mail
+### 2. Set up the database
 
-    footer avec les contacts + icône réseaux sociaux (page acceuil, services)
+Create a MySQL/MariaDB database named:
 
-Pasic Ena:
+```text
+CLS
+```
 
-    page à propos complète
+Then import:
 
-        + insertion image 
+```text
+Last_db.sql
+```
 
-    page postuler 
+Example:
 
-        realisation du formulaire complet 
-        avec les différentes zones d'entrée texte
-        
-        liason avec la page admin
+```bash
+mysql -u root -p CLS < Last_db.sql
+```
 
-Ziani Adam:
+### 3. Configure the database
 
-    Page Actualité utilisateur / admin
-    
-    utilisation de ckeditor pour permettre à l'admin de lui même 
-    rédiger ses artciles
+Edit the file:
 
+```text
+conf.inc.php
+```
 
+and configure your database credentials.
 
+### 4. Start the website
 
+Place the project inside your Apache web directory and open:
+
+```text
+http://localhost/projet/accueil.php
+```
+
+## 🎯 Project Goal
+
+The goal of this project is to provide **CLS Consulting** with a complete web platform for presenting its services in electricity, renewable energy, photovoltaic systems, charging stations, and consulting.
+
+The website also provides tools for customer communication, job applications, and website administration.
+
+## 👥 Team
+
+* **Maxime Renaux**
+* **Adam Ziani**
+* **Ali Uçar**
+* **Ena Pasic**
+
+## 📚 Academic Project
+
+This project was developed as part of a **web development project**.
+
+---
+
+🌱 **CLS Consulting — Electrical solutions for a more sustainable future.**
